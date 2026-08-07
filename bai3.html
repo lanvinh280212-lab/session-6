@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destructuring với Object</title>
+</head>
+<body>
+    <script>
+        const userProfile = {
+            username: "Nguyễn Thị Lan",
+            age: 22,
+            email: "lan@gamil",
+            address: {
+                city: "Hà Nội",
+                district: "Nam Từ Liêm"
+            }
+        }
+
+        const {
+            username : fullname,
+            address: {city}
+        } = userProfile;
+
+        console.log("Họ Và Tên: ", fullname);
+        console.log("Thành Phố: ", city);
+    </script>
+</body>
+</html>

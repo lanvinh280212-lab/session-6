@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Strings và Nội suy biến</title>
+    <link rel="icon" href="data:,">
+</head>
+<body>
+    <script>
+        const productName = "Bàn phím cơ";
+        const productPrice = 150;
+        const quantity = 2;
+
+        const message = `You bought ${quantity} units of \
+        ${productName} for a total of$${productPrice * quantity}`;
+
+        console.log(message);
+    </script>
+</body>
+</html>

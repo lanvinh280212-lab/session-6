@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest Parameters trong Hàm</title>
+</head>
+<body>
+    <script>
+        function sumAllNumbers(...numbers) {
+            let sum = numbers.reduce((total, current) => total + current, 0);
+            return sum;
+        }
+
+        console.log("Tổng của 1, 2, 3 là:", sumAllNumbers(1, 2, 3));
+            console.log("Tổng của 5, 10, 15, 20 là:", sumAllNumbers(5, 10, 15, 20));
+            console.log("Tổng của 100 là:", sumAllNumbers(100));
+            console.log("Tổng khi không truyền tham số nào là:", sumAllNumbers());
+    </script>
+</body>
+</html>

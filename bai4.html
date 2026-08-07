@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Operator: Sao chép và Gộp mảng</title>
+</head>
+<body>
+    <script>
+        const  oldHardware = ["CPU", "RAM"];
+        const  newHardware = ["SSD", "GPU"];
+
+        const  allHardware = [...oldHardware, ...newHardware, "Monitor"];
+
+        console.log("Mảng cũ: ", oldHardware );
+        console.log("mảng mới : ", newHardware);
+        console.log("Mảng tổng cũ và mới :", allHardware);
+    </script>
+</body>
+</html>
